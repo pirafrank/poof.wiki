@@ -1,8 +1,6 @@
-# Roadmap
-
 ## Overview
 
-This document outlines both implemented and planned features for *poof*. The roadmap is organized by feature categories, commands, supported platforms, and compatible archive types.
+This document outlines both implemented and planned features for *poof*. This file also serves as roadmap. It is organized by feature categories, commands, supported platforms, and compatible archive types.
 
 Items are listed in no particular order. The list is not final and may change over time.
 
