@@ -9,4 +9,6 @@ Some of the information you'll find here:
 - Documentation
 - Support links
 
-TBD
+Please check the sidebar for links and additional information.
+
+Thank you for reaching this page.
