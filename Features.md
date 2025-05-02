@@ -12,7 +12,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [x] Automatic understanding of the correct binary for the platform *poof* is running on
 - [x] Download and extract it to cache dir, install to data dir, and symlink to bin directory
 - [x] Select `latest` version for download if no version is specified
-- [ ] Download and install of user-defined version of the binary
+- [x] Download and install of user-defined version of the binary
 - [x] Use tag_name from serde parsed API output as subdir for all installs, including *latest*
 - [x] Support archives that contain a directory with the same name as the archive inside
 - [ ] Easier install via shell script
