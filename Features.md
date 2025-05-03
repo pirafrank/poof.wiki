@@ -6,6 +6,10 @@ Items are listed in no particular order. The list is not final and may change ov
 
 Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/feature%20request).
 
+## Concepts
+
+- **slug**: a `USER/REPO` string
+
 ## Features
 
 - [x] Support for GitHub releases API (version 2022-11-28)
@@ -16,16 +20,14 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [x] Use tag_name from serde parsed API output as subdir for all installs, including *latest*
 - [x] Support archives that contain a directory with the same name as the archive inside
 - [ ] Easier install via shell script
+- [x] Ship pre-built binaries
 - [x] Install via `cargo install poof`
 - [x] Install via `cargo binstall poof`
-- [ ] Add proper logging to sysout
-- [x] Add debug info
-- [x] Shell integration
+- [x] Hidden `debug` command to show environment info
+- [x] Shell integration (via `enable` command)
 - [ ] Support providers other than github
   - [ ] GitLab.com
   - [ ] Codeberg
-- [x] CI pipeline
-- [x] Release pipeline
 
 ## Commands
 
@@ -35,21 +37,31 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [x] `install`, download the binary for current platform and install to poof's bin directory
 - [x] `list`, list all installed binaries
 - [x] `use`, make an installed version the one to be used by default
-- [ ] `update`, update an installed binary to the latest version
+- [ ] `update USER/REPO`, update an installed binary to the latest version
 - [ ] `update --all`, update all installed binaries to their latest versions
 - [ ] `update --self`, use poof to update poof itself
-- [ ] `remove`, remove symlink to a binary installed in poof
-- [ ] `purge`, remove all installed binaries
+- [ ] `remove USER/REPO`, remove symlink to a binary installed in poof's bin dir
+- [ ] `purge USER/REPO`, remove all installed binaries for a given slug (username/reponame)
 - [x] `check`, check if poof's bin directory is in the `$PATH`
 - [x] `version`, show version information about poof
 - [x] `info`, show install and environment
 - [ ] `run`, run a specific version of a command (useful when multiple versions are installed and you don't want to change the default one)
 - [ ] `export`, export installed apps and their version in JSON or YAML format
 - [ ] `import`, import installed apps and their version in JSON or YAML format
-- [ ] `hold`, disabl updates for an app
+- [ ] `hold`, disable updates for an app
 - [ ] `unhold`, re-enable updates for an app
 - [x] Support for `--help` flag for all commands
 - [ ] Support shortened versions of commands (e.g. `poof i` for `poof install`)
+
+## Development
+
+- [ ] Add proper logging to sysout
+- [ ] Tests, Tests, Tests!
+- [x] CI pipeline
+- [x] CI `cross` check pipeline
+- [x] Release pipeline
+- [x] Security audit pipeline
+- [x] License check pipeline (checks deps license compatibility)
 
 ## Platform support
 
@@ -66,7 +78,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 
 ## Archive types
 
-Archive types of pre-built software to download and install:
+Supported archive types of pre-built software to download and install:
 
 - [x] non compressed archives
 - [x] support for `application/zip` archives
