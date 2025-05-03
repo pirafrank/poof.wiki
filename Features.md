@@ -53,8 +53,8 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [x] `version`, show version information about poof
 - [x] `info`, show install and environment
 - [ ] `run EXEC VERSION -- args...`, run a specific version of a command (useful when multiple versions are installed and you don't want to change the default one)
-- [ ] `export`, export installed apps and their version in JSON or YAML format
-- [ ] `import`, import installed apps and their version in JSON or YAML format
+- [ ] `export`, export installed apps and their version in plain text (default), JSON, or YAML format
+- [ ] `import`, import installed apps and their version in plain text (default), JSON, or YAML format
 - [ ] `hold`, disable updates for an app
 - [ ] `unhold`, re-enable updates for an app
 - [x] Support for `--help` flag for all commands
