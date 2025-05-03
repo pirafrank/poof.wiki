@@ -12,22 +12,25 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 
 ## Features
 
-- [x] Support for GitHub releases API (version 2022-11-28)
+- [x] Install GitHub releases. Support for GitHub releases API (version 2022-11-28)
 - [x] Automatic understanding of the correct binary for the platform *poof* is running on
-- [x] Download and extract it to cache dir, install to data dir, and symlink to bin directory
 - [x] Select `latest` version for download if no version is specified
 - [x] Download and install of user-defined version of the binary
+- [x] Download and extract it to cache dir, install to data dir, and symlink to bin directory
 - [x] Use tag_name from serde parsed API output as subdir for all installs, including *latest*
+- [x] Cleanup 'v' version prefix
 - [x] Support archives that contain a directory with the same name as the archive inside
 - [ ] Easier install via shell script
 - [x] Ship pre-built binaries
 - [x] Install via `cargo install poof`
 - [x] Install via `cargo binstall poof`
+- [ ] `crossterm`-based terminal output
 - [x] Hidden `debug` command to show environment info
 - [x] Shell integration (via `enable` command)
 - [ ] Support providers other than github
   - [ ] GitLab.com
   - [ ] Codeberg
+- [ ] Multi-thread path traversal in `list` command
 
 ## Commands
 
