@@ -30,7 +30,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] Support providers other than github
   - [ ] GitLab.com
   - [ ] Codeberg
-- [ ] Multi-thread path traversal in `list` command
+- [x] Multi-thread path traversal in `list` command
 
 ## Commands
 
@@ -44,7 +44,8 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] `update --all`, update all installed binaries to their latest versions
 - [ ] `update --self`, use poof to update poof itself
 - [ ] `remove USER/REPO`, remove symlink to a binary installed in poof's bin dir
-- [ ] `purge USER/REPO`, remove all installed binaries for a given slug (username/reponame)
+- [ ] `purge USER/REPO`, remove **all** installed binaries for a given slug (username/reponame)
+- [ ] `cleanup`, empty cache dir
 - [x] `check`, check if poof's bin directory is in the `$PATH`
 - [x] `version`, show version information about poof
 - [x] `info`, show install and environment
