@@ -58,11 +58,12 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] `hold`, disable updates for an app
 - [ ] `unhold`, re-enable updates for an app
 - [x] Support for `--help` flag for all commands
+- [x] Increasing logging verbosity to sysout via `-v...` flags
+- [ ] Optional logs to file (with same level verbosity as above)
 - [ ] Support shortened versions of commands (e.g. `poof i` for `poof install`)
 
 ## Development
 
-- [ ] Add proper logging to sysout
 - [ ] Tests, Tests, Tests!
 - [x] CI pipeline
 - [x] CI `cross` check pipeline
