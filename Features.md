@@ -31,6 +31,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
   - [ ] GitLab.com
   - [ ] Codeberg
 - [x] Multi-thread path traversal in `list` command
+- [ ] Multi-thread updates with `update --all` command
 
 ## Commands
 
