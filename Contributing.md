@@ -6,14 +6,16 @@ A full guide about how to contribute is available [here](https://github.com/pira
 
 Please use git conventional commits with prefixes as listed in [git cliff configuration](http://github.com/pirafrank/poof/blob/main/cliff.toml#L68) for the project.
 
-## Development environment
+## Dev platforms
 
-Supported development environments are:
+The following platforms are supported to develop *poof* on:
 
 - Linux (x86_64, aarm64)
-- Linux on x86_64 WSL2
+- WSL2 (Debian-based on x86_64)
 - macOS on Intel
 - macOS on Apple Silicon
+
+## Dev environment
 
 You'll need:
 
