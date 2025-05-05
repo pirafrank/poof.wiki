@@ -94,7 +94,5 @@ Supported archive types of pre-built software to download and install:
 - [x] support for `application/x-gtar` archives
 - [x] support for `application/x-xz` archives
 - [x] support for `application/x-bzip2` archives
-- [x] support for `application/x-tar` archives
-- [x] support for `application/x-7z-compressed` archives
 - [x] support for `application/x-tar` archives (experimental)
 - [x] support for `application/x-7z-compressed` archives (experimental)
