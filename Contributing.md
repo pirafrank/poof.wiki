@@ -1,6 +1,4 @@
-Some useful links
-
-## Contributing
+## How to contribute
 
 A full guide about how to contribute is available [here](https://github.com/pirafrank/poof/blob/main/CONTRIBUTING.md).
 
