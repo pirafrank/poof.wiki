@@ -4,6 +4,25 @@ Some useful links
 
 A full guide about how to contribute is available [here](https://github.com/pirafrank/poof/blob/main/CONTRIBUTING.md).
 
+Please use git conventional commits with prefixes as listed in [git cliff configuration](http://github.com/pirafrank/poof/blob/main/cliff.toml#L68) for the project.
+
+## Development environment
+
+Supported development environments are:
+
+- Linux (x86_64, aarm64)
+- Linux on x86_64 WSL2
+- macOS on Intel
+- macOS on Apple Silicon
+
+You'll need:
+
+- `zsh` or `bash`
+- `git`
+- Rust + `cargo`
+- [just](https://github.com/casey/just)
+- An IDE or a text editor w/ LSP (VS Code, neovim, etc.)
+
 ## Target branch
 
 `main` is the go to branch to target PRs.
