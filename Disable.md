@@ -1,5 +1,7 @@
 ## Disable
 
+poof's `bin` directory by default is added at the beginning of `$PATH` so that binaries in it take precedence over any other same-named version you may have installed other ways.
+
 If you want to disable `poof` without uninstalling it, you can do so by removing its `bin` directory from your `$PATH`.
 
 ### Permanent
