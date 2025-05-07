@@ -1,5 +1,5 @@
 * [Home](https://github.com/pirafrank/poof/wiki)
 * [How to install](https://github.com/pirafrank/poof/wiki/How-to-install)
-* [Features](https://github.com/pirafrank/poof/wiki/Features)
+* [Features and Roadmap](https://github.com/pirafrank/poof/wiki/Features)
 * [Support](https://github.com/pirafrank/poof/wiki/Support)
 * [Contributing](https://github.com/pirafrank/poof/wiki/Contributing)
