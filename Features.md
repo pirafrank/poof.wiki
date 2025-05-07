@@ -65,7 +65,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 
 ## Archive types
 
-Supported archive types from GitHub releases to download, unpack, and install:
+Supported archive types of GitHub releases to download, unpack, and install:
 
 - [x] non compressed archives
 - [x] support for `application/zip` archives
