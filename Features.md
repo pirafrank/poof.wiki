@@ -4,6 +4,8 @@ This document outlines both implemented and planned features for *poof*. This fi
 
 Items are listed in no particular order. The list is not final and may change over time.
 
+Currently supported commands are always defined in [Usage](https://github.com/pirafrank/poof#usage) section of the readme.
+
 Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/feature%20request).
 
 ## Features
