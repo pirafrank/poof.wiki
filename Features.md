@@ -21,7 +21,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] Perform checksum validation if release has one
 - [x] Download and extract it to cache dir, install to data dir, and symlink to bin directory
 - [x] Use tag_name from serde parsed API output as subdir for all installs, including *latest*
-- [x] Cleanup 'v' version prefix
+- [x] Cleanup of `v` version prefix of release, if release has it
 - [x] Support archives that contain a directory with the same name as the archive inside
 - [ ] Easier install via shell script
 - [x] Ship pre-built binaries
