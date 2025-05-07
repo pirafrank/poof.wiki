@@ -64,11 +64,11 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 Supported archive types of GitHub releases to download, unpack, and install:
 
 - [x] non compressed archives
-- [x] support for `application/zip` archives
-- [x] support for `application/gzip` archives
-- [ ] support for `application/x-gzip` archives
-- [x] support for `application/x-gtar` archives
-- [x] support for `application/x-xz` archives
-- [x] support for `application/x-bzip2` archives
-- [x] support for `application/x-tar` archives (experimental)
-- [x] support for `application/x-7z-compressed` archives (experimental)
+- [x] `application/zip` archives
+- [x] `application/gzip` archives
+- [ ] `application/x-gzip` archives
+- [x] `application/x-gtar` archives
+- [x] `application/x-xz` archives
+- [x] `application/x-bzip2` archives
+- [x] `application/x-tar` archives (experimental)
+- [x] `application/x-7z-compressed` archives (experimental)
