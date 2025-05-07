@@ -1,3 +1,5 @@
+## Uninstall
+
 ### Pre-built binary
 
 If you have downloaded the pre-built binary, just delete it.
