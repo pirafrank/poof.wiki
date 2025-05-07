@@ -33,13 +33,16 @@ Below, an example of the structure you may usually find:
 
 ## About poof's `bin` directory
 
-After installing `poof`, you need to add its `bin` directory to your `$PATH`. Be sure it is at the beginning of your `$PATH` so that it takes precedence over any other version of the same binary you may have installed other ways.
+After installing `poof`, you need to add its `bin` directory to your `$PATH`.
 
 Having a dedicated directory for `poof` binaries is a good practice, as it allows you to:
 
 - keep them separate from other software installed on your system,
 - keep them separate from paths you may manually edit (like `~/.local/bin`),
 - easily temporarily disable `poof` by removing the directory from your `$PATH` (see below).
+
+> [!IMPORTANT]
+> Be sure it is at the beginning of your `$PATH` so that it takes precedence over any other version of the same binary you may have installed other ways.
 
 ## Cache
 
