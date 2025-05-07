@@ -63,15 +63,6 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] Optional logs to file (with same level verbosity as above)
 - [ ] Support shortened versions of commands (e.g. `poof i` for `poof install`)
 
-## Development features
-
-- [ ] Tests, Tests, Tests!
-- [x] CI pipeline
-- [x] CI `cross` check pipeline
-- [x] Release pipeline
-- [x] Security audit pipeline
-- [x] License check pipeline (checks deps license compatibility)
-
 ## Archive types
 
 Supported archive types from GitHub releases to download, unpack, and install:
