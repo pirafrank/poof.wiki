@@ -82,6 +82,9 @@ export PATH="${HOME}/Library/Application Support/poof/bin:${PATH}"
 
 Then reload your shell.
 
+> [!IMPORTANT]
+> Be sure it is at the beginning of your `$PATH` so that it takes precedence over any other version of the same binary you may have installed other ways.
+
 ## Done!
 
 Now try to install something, for example:
