@@ -6,10 +6,20 @@ If you want to disable `poof` without uninstalling it, you can do so by removing
 
 Comment out the line adding poof's `bin` directory to `PATH` in your `~/.bashrc` or `~/.zshrc` file.
 
-Then reload your shell.
+Then `source` your configuration or reload your shell.
 
 ### Temporarily
 
-Remove the directory from `$PATH` variable in your shell session.
+Remove the directory from `$PATH` variable in your shell session. Below an handy one-liner.
 
-Then reload your shell.
+On Linux:
+
+```sh
+export PATH=$(echo "$PATH" | tr ':' '\n' | grep -v "$HOME/.local/share/poof/bin" | paste -sd ':')
+```
+
+On macOS:
+
+```sh
+export PATH=$(echo "$PATH" | tr ':' '\n' | grep -v "$HOME/Library/Application Support/poof/bin" | paste -sd ':')
+```
