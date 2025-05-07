@@ -10,3 +10,5 @@
 * [Support](https://github.com/pirafrank/poof/wiki/Support)
 * [Development](https://github.com/pirafrank/poof/wiki/Development)
 * [Contributing](https://github.com/pirafrank/poof/wiki/Contributing)
+* [Disable](https://github.com/pirafrank/poof/wiki/Disable)
+* [Uninstall](https://github.com/pirafrank/poof/wiki/Uninstall)
