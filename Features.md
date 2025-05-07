@@ -14,10 +14,11 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 
 ## Features
 
-- [x] Install GitHub releases. Support for GitHub releases API (version 2022-11-28)
+- [x] Download from GitHub releases. Support for GitHub releases API (version 2022-11-28)
 - [x] Automatic understanding of the correct binary for the platform *poof* is running on
 - [x] Select `latest` version for download if no version is specified
-- [x] Download and install of user-defined version of the binary
+- [x] Option to download and install of user-defined version of the binary
+- [ ] Perform checksum validation if release has one
 - [x] Download and extract it to cache dir, install to data dir, and symlink to bin directory
 - [x] Use tag_name from serde parsed API output as subdir for all installs, including *latest*
 - [x] Cleanup 'v' version prefix
