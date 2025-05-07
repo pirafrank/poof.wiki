@@ -1,4 +1,4 @@
-## Where does poof stores data?
+## Data
 
 `poof` stores its data in standard directories via the [dirs](https://crates.io/crates/dirs) crate. Specifically, its data root is in:
 
