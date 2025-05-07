@@ -7,4 +7,5 @@
   * [Commands](https://github.com/pirafrank/poof/wiki/Features#commands)
   * [Archive types](https://github.com/pirafrank/poof/wiki/Features#archive-types)
 * [Support](https://github.com/pirafrank/poof/wiki/Support)
+* [Development](https://github.com/pirafrank/poof/wiki/Development)
 * [Contributing](https://github.com/pirafrank/poof/wiki/Contributing)
