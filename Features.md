@@ -62,7 +62,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [ ] Optional logs to file (with same level verbosity as above)
 - [ ] Support shortened versions of commands (e.g. `poof i` for `poof install`)
 
-## Development
+## Development features
 
 - [ ] Tests, Tests, Tests!
 - [x] CI pipeline
@@ -71,26 +71,14 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - [x] Security audit pipeline
 - [x] License check pipeline (checks deps license compatibility)
 
-## Platform support
-
-- [x] Linux x86_64
-- [x] Linux aarch64
-- [x] macOS x86_64
-- [x] macOS aarch64
-- [ ] FreeBSD x86_64
-- [ ] Windows x86_64
-- [ ] Windows aarch64
-- [ ] Linux riscv64gc
-- [ ] Linux i586
-- [ ] Linux armv7 hard float
-
 ## Archive types
 
-Supported archive types of pre-built software to download and install:
+Supported archive types from GitHub releases to download, unpack, and install:
 
 - [x] non compressed archives
 - [x] support for `application/zip` archives
 - [x] support for `application/gzip` archives
+- [ ] support for `application/x-gzip` archives
 - [x] support for `application/x-gtar` archives
 - [x] support for `application/x-xz` archives
 - [x] support for `application/x-bzip2` archives
