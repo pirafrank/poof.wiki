@@ -4,7 +4,7 @@ poof's `bin` directory by default is added at the beginning of `$PATH` so that b
 
 If you want to disable `poof` without uninstalling it, you can do so by removing its `bin` directory from your `$PATH`.
 
-### Permanent
+### Permanently
 
 Comment out the line adding poof's `bin` directory to `PATH` in your `~/.bashrc` or `~/.zshrc` file.
 
