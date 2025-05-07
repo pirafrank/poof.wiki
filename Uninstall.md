@@ -15,6 +15,6 @@ cargo uninstall poof
 After you uninstall `poof`, you should:
 
 - remove its `bin` directory from your `$PATH`
-- delete its [data and cache](https://github.com/pirafrank/poof/wiki/Where-poof-stores-data) directories as well.
+- delete its [data and cache](https://github.com/pirafrank/poof/wiki/Where-data-is-stored) directories as well.
 
 Sorry to see you go! Please [provide feedback](https://github.com/pirafrank/poof/issues/new/choose) about what went wrong.
