@@ -11,6 +11,7 @@ Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/
 - **slug**: a `USER/REPO` string
 - **binary**: a slug with a specific version
 - **asset**: a slug with all of its relative versions
+- **executable**: an exec file (can be ELF, Mach-O, etc.)
 
 ## Features
 
