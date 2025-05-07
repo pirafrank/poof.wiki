@@ -1,6 +1,6 @@
 ## Disable
 
-If you want to disable `poof`, you can do so by removing its `bin` directory from your `$PATH`.
+If you want to disable `poof` without uninstalling it, you can do so by removing its `bin` directory from your `$PATH`.
 
 ### Permanent
 
