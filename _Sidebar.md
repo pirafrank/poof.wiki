@@ -1,7 +1,7 @@
 * [Home](https://github.com/pirafrank/poof/wiki)
 * [Supported platforms](https://github.com/pirafrank/poof/wiki/Supported-platforms)
 * [How to install](https://github.com/pirafrank/poof/wiki/How-to-install)
-* [Where data is stored](https://github.com/pirafrank/poof/wiki/Where-poof-stores-data)
+* [Where data is stored](https://github.com/pirafrank/poof/wiki/Where-data-is-stored)
 * [Features and Roadmap](https://github.com/pirafrank/poof/wiki/Features)
   * [Concepts](https://github.com/pirafrank/poof/wiki/Features#concepts)
   * [Features](https://github.com/pirafrank/poof/wiki/Features#features)
