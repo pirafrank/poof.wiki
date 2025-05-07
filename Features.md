@@ -6,13 +6,6 @@ Items are listed in no particular order. The list is not final and may change ov
 
 Got a feature request? Open an [issue](https://github.com/pirafrank/poof/labels/feature%20request).
 
-## Concepts
-
-- **slug**: a `USER/REPO` string
-- **binary**: a slug with a specific version
-- **asset**: a slug with all of its relative versions
-- **executable**: an exec file (can be ELF, Mach-O, etc.)
-
 ## Features
 
 - [x] Download from GitHub releases. Support for GitHub releases API (version 2022-11-28)
