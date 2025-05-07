@@ -33,7 +33,7 @@ Below, an example of the structure you may usually find:
 
 ## About poof's `bin` directory
 
-After installing `poof`, you need to add its `bin` directory to your `$PATH`.
+After installing `poof`, you add its `bin` directory to your `$PATH` via `poof enable` command.
 
 Having a dedicated directory for `poof` binaries is a good practice, as it allows you to:
 
