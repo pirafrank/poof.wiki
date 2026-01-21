@@ -102,5 +102,11 @@ Done!
 Now try to install something, for example:
 
 ```sh
-poof install pirafrank/rust_exif_renamer
+poof install pirafrank/vault-conductor
+```
+
+To know more, run:
+
+```sh
+poof help
 ```
