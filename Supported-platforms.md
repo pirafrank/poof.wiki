@@ -1,4 +1,6 @@
-List of supported platforms.
+Poof is designed to support most common platforms and run on a wide range of architectures.
+
+As a rule of thumb, it should run on any Linux or macOS install from the last 10 years.
 
 ## Linux
 
