@@ -1,6 +1,16 @@
-## Getting it (stable)
+## Stable
 
 Multiple ways supported. Choose the one you prefer.
+
+### Quick one-liner
+
+Automatically downloads the right pre-built binary for your OS and architecture.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/pirafrank/poof/main/install.sh | sh
+```
+
+It will install `poof` in `${HOME}/.local/bin`.
 
 ### Pre-built binary
 
@@ -36,17 +46,17 @@ cargo install --locked --git https://github.com/pirafrank/poof --tag VERSION
 > [!IMPORTANT]
 > Replace `VERSION` with the desired version to install. Not specifying a tag will install from `main` branch. Read section below for more info. 
 
-## Getting it (edge)
+## Edge
 
 Build and install from source code on `main` branch on GitHub.
 
-The `main` branch should be stable, but it's unreleased software and may contain bugs or breaking changes not yet documented in [CHANGELOG.md](https://github.com/pirafrank/poof/blob/main/CHANGELOG.md). It should considered beta quality software.
+The `main` branch should be considered stable. Yet it may contain unreleased software with bugs or breaking changes not yet documented in [CHANGELOG.md](https://github.com/pirafrank/poof/blob/main/CHANGELOG.md). It should considered release-candidate quality software.
 
 ```sh
 cargo install --locked --git https://github.com/pirafrank/poof
 ```
 
-## After install
+## Before first run
 
 After installing poof, it's necessary to add its `bin` directory to `$PATH`.
 
@@ -85,7 +95,9 @@ Then reload your shell.
 > [!IMPORTANT]
 > Be sure it is at the beginning of your `$PATH` so that it takes precedence over any other version of the same binary you may have installed other ways.
 
-## Done!
+Done!
+
+## Usage
 
 Now try to install something, for example:
 
