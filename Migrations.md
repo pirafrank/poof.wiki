@@ -2,7 +2,7 @@
 
 This page to handle all breaking changes causing some sort of migration, if any, among certain versions.
 
-Anything not explicitly listed won't need a migration.
+**Anything not explicitly listed won't need a migration.**
 
 ## 0.4.0 to 0.5.0
 
