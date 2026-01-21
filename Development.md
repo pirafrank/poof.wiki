@@ -20,7 +20,7 @@ You'll need:
 ## Development features
 
 - [x] Just tasks
-- [ ] Tests, Tests, Tests!
+- [x] Tests, Tests, Tests!
 - [x] CI pipeline
 - [x] CI `cross` check pipeline
 - [x] `git cliff`-generated changelog
