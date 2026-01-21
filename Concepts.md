@@ -1,5 +1,7 @@
 Both in code and in documentation you may come across the different concepts and abstractions.
 
+## Before we start
+
 Before we start some common concepts:
 
 - **executable**: an exec file (can be ELF, Mach-O, etc.)
@@ -8,6 +10,8 @@ Before we start some common concepts:
 - **asset**: one of the files published with a release. Note that:
   - there may be more than one asset to download to your OS and architecture (e.g. `ahmetb/kubectx` having both `kubectx` and `kubens`)
   - or there may be more than one executable file inside an asset (e.g. a release tar.gz containing multiple tools)
+
+## Poof's concepts
 
 Below `poof`'s concepts with some *magic!*:
 
