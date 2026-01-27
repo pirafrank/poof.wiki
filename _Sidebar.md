@@ -13,7 +13,7 @@
   * [Versioning policy](https://github.com/pirafrank/poof/wiki/Versioning-policy)
   * [Where data is stored](https://github.com/pirafrank/poof/wiki/Where-data-is-stored)
 * [Project goals](https://github.com/pirafrank/poof/wiki/Project-goals)
-* [Features and Roadmap](https://github.com/pirafrank/poof/wiki/Features)
+* [Roadmap](https://github.com/pirafrank/poof/wiki/Roadmap)
   * [Features](https://github.com/pirafrank/poof/wiki/Features#features)
   * [Commands](https://github.com/pirafrank/poof/wiki/Features#commands)
   * [Archive types](https://github.com/pirafrank/poof/wiki/Features#archive-types)
