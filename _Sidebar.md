@@ -1,6 +1,8 @@
 * [Home](https://github.com/pirafrank/poof/wiki)
 * [Supported platforms](https://github.com/pirafrank/poof/wiki/Supported-platforms)
 * [How to install](https://github.com/pirafrank/poof/wiki/How-to-install)
+  * [Stable](https://github.com/pirafrank/poof/wiki/How-to-install#stable)
+  * [Edge](https://github.com/pirafrank/poof/wiki/How-to-install#edge)
 * [Usage](https://github.com/pirafrank/poof/wiki/Usage)
   * [Migrations](https://github.com/pirafrank/poof/wiki/Migrations)
 * [Concepts](https://github.com/pirafrank/poof/wiki/Concepts)
