@@ -4,7 +4,7 @@
   * [Stable](https://github.com/pirafrank/poof/wiki/How-to-install#stable)
   * [Edge](https://github.com/pirafrank/poof/wiki/How-to-install#edge)
 * [Usage](https://github.com/pirafrank/poof/wiki/Usage)
-  * [Migrations](https://github.com/pirafrank/poof/wiki/Migrations)
+* [Migrations (deprecated)](https://github.com/pirafrank/poof/wiki/Migrations)
 * [Concepts](https://github.com/pirafrank/poof/wiki/Concepts)
 * [Versioning policy](https://github.com/pirafrank/poof/wiki/Versioning-policy)
 * [Where data is stored](https://github.com/pirafrank/poof/wiki/Where-data-is-stored)
