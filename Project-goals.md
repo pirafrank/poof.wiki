@@ -1,6 +1,6 @@
 What the development is focused on.
 
-Poof is built upon the UNIX philosophy of _do one thing and do it well_. The development focus remains strictly on adhering to this principle, ensuring the tool delivers focused, reliable functionality without introducing unnecessary complexity or features that are another tool job.
+Poof is built upon the UNIX philosophy of _do one thing and do it well_. The development focus remains strictly on adhering to this principle, ensuring the tool delivers focused, reliable functionality without introducing unnecessary complexity or features better handled by other tools.
 
 ## Project goals
 
