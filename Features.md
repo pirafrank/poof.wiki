@@ -2,7 +2,7 @@
 
 - **🚀 Easy to use**: Sensible commands that are easy to remember and type. Just run `poof help` to know more
 - **👤 User-space**: Designed to work in user-space and be portable. No root access needed to manage your tools
-- **🧠 Smart asset selection**: Automatically detects your OS, architecture, and libc (glibc vs musl) to download the right binary for your configuration. Supports multi-tool releases, multi-binary assets, mono-repos, and repositories no>
+- **🧠 Smart asset selection**: Automatically detects your OS, architecture, and libc (glibc vs musl) to download the right binary for your configuration. Supports multi-tool releases, multi-binary assets, mono-repos, and repositories not following Semantic Versioning
 - **📦 Archive format support**: Handles 10+ formats including ZIP, TAR, 7z, and all their compressed variants with magic number validation
 - **🔄 Version management**: Install multiple versions of the same tool side-by-side and switch between them instantly with `poof use`
 - **🧹 Clean management**: XDG-compliant directory structure with separate cache, data, and bin directories
