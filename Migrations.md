@@ -1,3 +1,9 @@
+
+> [!NOTE]
+> Deprecated. Poof should be stable enough not to need more migrations in the foreseeable future.
+
+---
+
 This page to handle all breaking changes causing some sort of migration, if any, among certain versions.
 
 **Anything not explicitly listed won't need a migration.**
