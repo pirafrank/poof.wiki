@@ -6,9 +6,10 @@ This will serve as documentation hub and to show supported features and more.
 
 Some of the information you'll find here:
 
+- Getting started
 - Feature list and supported commands
-- Contribution guide
 - Documentation
+- Contribution guide
 - Support links
 
 Please check the sidebar for links and additional information.
